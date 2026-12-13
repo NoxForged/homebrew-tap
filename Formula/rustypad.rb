@@ -4,7 +4,7 @@ class Rustypad < Formula
   desc "Use an iPad as a portrait extended screen for your Mac over Wi-Fi"
   homepage "https://github.com/noxforged/rustypad"
   url "https://github.com/noxforged/rustypad/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_RELEASE_TARBALL_SHA256"
+  sha256 "5fc5bfa514519f80892caff32ee4c823db7b55668d74de88f738e8792d944f08"
   license "MIT"
   head "https://github.com/noxforged/rustypad.git", branch: "main"
 
@@ -35,7 +35,7 @@ class Rustypad < Formula
   def caveats
     <<~EOS
       Copy the app to your Applications folder, then open it:
-        cp -R "#{opt_prefix}/RustyPad.app" ~/Applications/ && open ~/Applications/RustyPad.app
+        mkdir -p ~/Applications && cp -R "#{opt_prefix}/RustyPad.app" ~/Applications/ && open ~/Applications/RustyPad.app
 
       The first time, macOS asks for Screen Recording (needed) and Accessibility
       (optional: keeps the Dock on your Mac, and Mac-only screenshots).
