@@ -3,8 +3,8 @@
 class Rustypad < Formula
   desc "Use an iPad as a portrait extended screen for your Mac over Wi-Fi"
   homepage "https://github.com/noxforged/rustypad"
-  url "https://github.com/noxforged/rustypad/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5fc5bfa514519f80892caff32ee4c823db7b55668d74de88f738e8792d944f08"
+  url "https://github.com/noxforged/rustypad/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "51639f42e981f9164dae7e5b6afe494c321cf56e35b8f49a78227c9614c0823e"
   license "MIT"
   head "https://github.com/noxforged/rustypad.git", branch: "main"
 
