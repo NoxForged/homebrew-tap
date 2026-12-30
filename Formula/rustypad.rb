@@ -10,7 +10,8 @@ class Rustypad < Formula
 
   depends_on "rust" => :build
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  # The build needs the macOS 26 SDK (Xcode 26 or its Command Line Tools), which needs macOS 15.6 or later.
+  depends_on macos: :sequoia
 
   def install
     # The screencapturekit/apple-cf crates run `swift build`, and SwiftPM's own
